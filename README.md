@@ -1,6 +1,6 @@
 ### Hi, I'm Yuri 👋
 
-Full-stack Software and AI engineer, and a CS senior at De La Salle University – Manila (graduating Dec 2026). I build products end to end, from client platforms to LLM-powered tools.
+Full-stack Software and AI engineer. CS at De La Salle University – Manila, awaiting graduation (early 2027). I build products end to end, from client platforms to LLM-powered tools.
 
 #### 🔭 Projects
 
